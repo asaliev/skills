@@ -1,0 +1,7 @@
+interface:
+  display_name: "Clear Writing"
+  short_description: "Write text people can read and act on quickly"
+  default_prompt: "Use $clear-writing to write or rewrite the text so its reader can understand and act on it quickly."
+
+policy:
+  allow_implicit_invocation: true

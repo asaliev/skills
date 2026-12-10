@@ -8,6 +8,7 @@ A collection of agent skills for personal use.
 | --- | --- | --- |
 | `code-review` | Reviews code changes for readability problems and overengineering. | You want a concise review of code changes with prioritized findings. |
 | `apply-code-review` | Implements review findings or explains why a finding was declined or deferred. | You want review feedback applied consistently. |
+| `clear-writing` | Shapes text for its reader and destination, and removes AI writing habits. | You want handoffs, artifacts, tickets, or messages that people can read and act on quickly. |
 
 ## Installation
 
