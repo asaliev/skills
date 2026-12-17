@@ -1,0 +1,8 @@
+interface:
+  display_name: "Apply Readability Review"
+  short_description: "Implement the findings from a code review"
+  default_prompt: "Use $apply-readability-review to implement the findings in the user-provided code review report."
+
+policy:
+  allow_implicit_invocation: true
+

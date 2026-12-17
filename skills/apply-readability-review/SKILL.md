@@ -1,5 +1,5 @@
 ---
-name: apply-code-review
+name: apply-readability-review
 description: Implement the findings from a code review. Use when given a
   code-review output (directly or via a handoff file) and asked to apply,
   implement, action, or fix the findings. Defines the decision procedure
