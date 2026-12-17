@@ -6,7 +6,7 @@ description: Write text that people can read and act on quickly. Use whenever yo
   messages, status updates, and Slack or email drafts. These are examples, not a
   full list. Also use when asked to rewrite, tighten, or de-AI a draft. Sets how to
   shape the text for its reader and where it will appear, and which AI writing
-  habits to remove. Do NOT use for writing code or reviewing code (use code-review).
+  habits to remove. Do NOT use for writing code or reviewing code (use readability-review).
 ---
 
 # Clear Writing

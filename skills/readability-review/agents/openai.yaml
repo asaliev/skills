@@ -1,0 +1,8 @@
+interface:
+  display_name: "Readability Review"
+  short_description: "Code review with prioritized findings"
+  default_prompt: "Use $readability-review to review the current changes and report the findings grouped by severity."
+
+policy:
+  allow_implicit_invocation: true
+

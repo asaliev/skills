@@ -1,5 +1,5 @@
 ---
-name: code-review
+name: readability-review
 description: Review code changes for readability problems and overengineering. Use when the user pastes a diff (between branches, staged or unstaged changes, a patch file), shares a snippet for review, or asks to review, critique, or check code they wrote or generated. Focused specifically on catching AI-agent failure modes — speculative abstractions, defensive checks against impossible states, duplicated helpers that already exist elsewhere, error-handling theatre, wrappers around single calls, and unclear naming. Do NOT use for debugging broken code, writing new features, performance analysis, security review, or architectural design.
 ---
 
